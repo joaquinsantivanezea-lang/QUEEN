@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queen 💕</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- AMBIENT PARTICLES -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- AUDIO -->
+  <audio id="bg-music" loop>
+    <source src="queen.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- MUSIC TOGGLE -->
+  <button class="music-btn" id="music-btn" title="Música">
+    <span id="music-icon">♪</span>
+  </button>
+
+  <!-- ======================== INTRO SCREEN ======================== -->
+  <section id="intro-screen" class="screen active">
+    <div class="intro-content">
+      <div class="crown-icon">👑</div>
+      <h1 class="title-queen">Queen <span class="heart-inline">💕</span></h1>
+      <p class="intro-subtitle">Una pequeña cosa hecha con amor… 💗</p>
+      <p class="intro-hint">Solo tú puedes desbloquear esto 💕</p>
+      <div class="intro-loader">
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== LOGIN SCREEN ======================== -->
+  <section id="login-screen" class="screen">
+    <div class="ambient-glow"></div>
+    <div class="login-card glass-card">
+      <div class="login-crown">👑</div>
+      <h2 class="login-title">Desbloquear 💕</h2>
+      <p class="login-desc">Este lugar fue creado solo para ti</p>
+      <div class="input-wrapper" id="input-wrapper">
+        <input
+          type="password"
+          id="password-input"
+          class="password-input"
+          placeholder="••••••"
+          maxlength="10"
+          autocomplete="off"
+        />
+        <div class="input-glow"></div>
+      </div>
+      <p class="password-hint">¿Recuerdas la fecha en la que nos conocimos? 🥺💕</p>
+      <button class="unlock-btn" id="unlock-btn">Desbloquear ✨</button>
+      <p class="error-msg" id="error-msg">Mmm… intenta otra vez amor 🥺💕</p>
+    </div>
+  </section>
+
+  <!-- ======================== MAIN EXPERIENCE ======================== -->
+  <section id="main-screen" class="screen">
+    <div class="hearts-rain" id="hearts-rain"></div>
+    <div class="main-content" id="main-content">
+      <div class="typewriter-container">
+        <div id="typewriter-text" class="typewriter-text"></div>
+        <span class="cursor-blink">|</span>
+      </div>
+    </div>
+
+    <!-- DECISION SECTION -->
+    <div class="decision-section" id="decision-section">
+      <div class="decision-card glass-card">
+        <div class="decision-title">¿Aceptas seguir construyendo este amor conmigo? 💍💕</div>
+        <div class="decision-buttons">
+          <button class="btn-yes" id="btn-yes">Sí acepto 💕</button>
+          <button class="btn-no" id="btn-no">No acepto 😔</button>
+        </div>
+        <p class="no-msg" id="no-msg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FINAL SCREEN ======================== -->
+  <section id="final-screen" class="screen">
+    <canvas id="fireworks-canvas"></canvas>
+    <div class="final-content">
+      <div class="big-heart" id="big-heart">💗</div>
+      <p class="final-msg">Mándale captura de esta respuesta al amor de tu vida 💕</p>
+      <p class="final-msg-sub">Porque él te ama muchísimo y quiere pasar toda su vida contigo 🥺💍</p>
+      <div class="final-hearts">
+        <span>💕</span><span>💖</span><span>💗</span><span>💓</span><span>💞</span>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
